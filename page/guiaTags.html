@@ -3,6 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
+    <link rel="stylesheet" href="../css/style.css">
     <title>Guia de Tags HTML</title>
 </head>
 
@@ -51,12 +52,12 @@
             < h6>
         </b> (menos importante).
     </p>
-    <h1>Exemplo H1</h1>
-    <h2>Exemplo H2</h2>
-    <h3>Exemplo H3</h3>
-    <h4>Exemplo H4</h4>
-    <h5>Exemplo H5</h5>
-    <h6>Exemplo H6</h6>
+    <h1>Exemplo </h1>
+    <h2>Exemplo </h2>
+    <h3>Exemplo </h3>
+    <h4>Exemplo </h4>
+    <h5>Exemplo </h5>
+    <h6>Exemplo </h6>
     <hr>
 
     <h2>
@@ -170,15 +171,68 @@
     </form>
     <hr>
 
-    <h2>
-        < img > - Imagem
-    </h2>
+    <h2> < img > - Imagem </h2>
     <p>
         Exibe uma imagem. Precisa do atributo <b>src</b>
         que representa o caminho da imagem. 
     </p>
-    <img src="sesi.png" width="100" height="100">
+    <img src="../img/avatar2.png" width="100" height="100">
     <hr>
+
+    <h2> < input > - Campo de Entrada</h2>
+    <p>Usado para criar diferentes tipos de campos de formulário.
+        O tipo é definido pelo atributo <b>type</b>. <br>
+        Exemplos:
+    </p>
+    <input type="text" placeholder="Digite seu nome">
+    <input type="password" placeholder="Digite sua senha">
+    <input type="email" placeholder="Digite seu email">
+    <input type="number" placeholder="Digite sua idade">
+    <hr>
+
+    <h2> < textarea > - Área de Texto </h2>
+    <p>Cria uma caixa de texto maior para mensagens ou descrições. Pode ter várias linhas.</p>
+    <textarea rows="4" cols="30"></textarea>
+    <hr>
+
+    <h2> < label > - Rótulo de Campo</h2>
+    <p>Define um rótulo descritivo para um campo de formulário.
+        O atributo <b>for</b> deve ser igual ao <b>id</b> do campo correspondente.
+    </p>
+    <label for="usuario">Usuário</label>
+    <input type="text" name="usuario" >
+    <hr>
+
+    <h2> < select > e < option > - Caixa de Seleção</h2>
+    <p>Usado para criar uma lista suspensa (drop-down).
+        < option > - define as ações.
+    </p>
+    <select>
+        <option >SP</option>
+        <option >RJ</option>
+        <option >BH</option>
+    </select>
+    <hr>
+
+    <h2> < input type="radio" > - Botões de Opção ></h2>
+    <p>Permitem escolher apenas uma opção.</p>
+
+    <input type="radio" name="opcao" value="V">Verdadeiro
+    <input type="radio" name="opcao" value="F">Falso
+    <hr>
+
+    <h2> < input type="checkbox" > - Caixa de Seleção</h2>
+    <p>Permitem selecionar várias opções ao mesmo tempo.</p>
+    <input type="checkbox" name="interesses" value="html">HTML
+    <input type="checkbox" name="interesses" value="css">CSS
+    <input type="checkbox" name="interesses" value="js">JS
+    <hr>
+
+    <h2> < button > - Botão</h2>
+    <p>Cria um botão clicável. Pode ser usado para enviar formuário ou executar ações com JS.</p>
+    <button>Enviar Dados</button>
+    <hr>
+
 
 
 </body>
